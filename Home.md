@@ -9,11 +9,10 @@ _Pipelines folder:_
 Ready-to-use CellProfiler pipelines for extraction of the CHARM-like feature vector.
 
 _Classifier folder:_   
-Python scripts for training and testing a classifier, as well as for further label-free classification. Note that a proper Python installation as well as the following libraries is required.
+Python scripts for training and testing a classifier, as well as for further label-free classification. Note that a proper Python installation as well as the following libraries is required:
    * Numpy (www.numpy.org/)
    * Scipy (www.scipy.org/)
    * Scikit-Learn (scikit-learn.org/)
-
 
  
 _Example folder:_   
